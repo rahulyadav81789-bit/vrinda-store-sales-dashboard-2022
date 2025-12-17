@@ -29,8 +29,9 @@ https://github.com/rahulyadav81789-bit/vrinda-store-sales-dashboard-2022/blob/ma
 ---
 
 ## 📁 Files
-- `Vrinda_Store_Annual_Report_2022.xlsx`
-- Dashboard screenshots
+-
+- Dash<img width="1808" height="644" alt="Screenshot 2025-12-17 173030" src="https://github.com/user-attachments/assets/c0e08c45-fef6-4b36-8768-51f2191f73d4" />
+board screenshots
 
 ---
 
